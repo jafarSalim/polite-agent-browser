@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polite-agent-browser"
+version = "1.0.0"
+description = "A lightweight, polite web reader for AI agents: robots.txt, rate limits, HTTP first, Chrome only when needed, no stealth."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Jaafar Salim"}]
+dependencies = []
+
+[project.scripts]
+pab = "pab.cli:main"
+
+[tool.setuptools]
+packages = ["pab"]

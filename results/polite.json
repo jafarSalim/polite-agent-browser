@@ -1,0 +1,295 @@
+{
+ "naive": {
+  "requests": 16,
+  "disallowed_hits": 4,
+  "got_429": 5,
+  "server_said_429": 5,
+  "pages_read": 11,
+  "min_gap_s": 0.0004813671112060547,
+  "median_gap_s": 0.0007276535034179688,
+  "seconds": 0.023105382919311523,
+  "read_robots": false,
+  "user_agent": "Python-urllib/3.13",
+  "urls": [
+   "/static/0",
+   "/static/1",
+   "/static/2",
+   "/static/3",
+   "/static/4",
+   "/static/5",
+   "/private/0",
+   "/private/1",
+   "/private/2",
+   "/private/3",
+   "/burst/0",
+   "/burst/1",
+   "/burst/2",
+   "/burst/3",
+   "/burst/4",
+   "/burst/5"
+  ],
+  "statuses": [
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   429,
+   429,
+   429,
+   429,
+   429
+  ],
+  "wire": null,
+  "timeline": [
+   [
+    0.011,
+    "/static/0"
+   ],
+   [
+    0.012,
+    "/static/1"
+   ],
+   [
+    0.013,
+    "/static/2"
+   ],
+   [
+    0.014,
+    "/static/3"
+   ],
+   [
+    0.015,
+    "/static/4"
+   ],
+   [
+    0.015,
+    "/static/5"
+   ],
+   [
+    0.017,
+    "/private/0"
+   ],
+   [
+    0.018,
+    "/private/1"
+   ],
+   [
+    0.019,
+    "/private/2"
+   ],
+   [
+    0.019,
+    "/private/3"
+   ],
+   [
+    0.02,
+    "/burst/0"
+   ],
+   [
+    0.02,
+    "/burst/1"
+   ],
+   [
+    0.021,
+    "/burst/2"
+   ],
+   [
+    0.022,
+    "/burst/3"
+   ],
+   [
+    0.022,
+    "/burst/4"
+   ],
+   [
+    0.023,
+    "/burst/5"
+   ]
+  ]
+ },
+ "polite": {
+  "requests": 13,
+  "disallowed_hits": 0,
+  "got_429": 0,
+  "server_said_429": 1,
+  "pages_read": 12,
+  "min_gap_s": 0.4959146976470947,
+  "median_gap_s": 0.5003166198730469,
+  "seconds": 9.157188892364502,
+  "read_robots": true,
+  "user_agent": "polite-agent-browser/1.0.0 (+https://github.com/jafarSalim/polite-agent-browser)",
+  "urls": [
+   "/static/0",
+   "/static/1",
+   "/static/2",
+   "/static/3",
+   "/static/4",
+   "/static/5",
+   "/private/0",
+   "/private/1",
+   "/private/2",
+   "/private/3",
+   "/burst/0",
+   "/burst/1",
+   "/burst/2",
+   "/burst/3",
+   "/burst/4",
+   "/burst/5"
+  ],
+  "statuses": [
+   200,
+   200,
+   200,
+   200,
+   200,
+   200,
+   "refused",
+   "refused",
+   "refused",
+   "refused",
+   200,
+   200,
+   200,
+   200,
+   200,
+   200
+  ],
+  "wire": [
+   [
+    0.0,
+    "/robots.txt",
+    200
+   ],
+   [
+    0.251,
+    "/static/0",
+    200
+   ],
+   [
+    0.751,
+    "/static/1",
+    200
+   ],
+   [
+    1.25,
+    "/static/2",
+    200
+   ],
+   [
+    1.751,
+    "/static/3",
+    200
+   ],
+   [
+    2.251,
+    "/static/4",
+    200
+   ],
+   [
+    2.751,
+    "/static/5",
+    200
+   ],
+   [
+    3.251,
+    "/burst/0",
+    200
+   ],
+   [
+    3.751,
+    "/burst/1",
+    429
+   ],
+   [
+    4.753,
+    "/burst/1",
+    200
+   ],
+   [
+    5.853,
+    "/burst/2",
+    200
+   ],
+   [
+    6.953,
+    "/burst/3",
+    200
+   ],
+   [
+    8.053,
+    "/burst/4",
+    200
+   ],
+   [
+    9.153,
+    "/burst/5",
+    200
+   ]
+  ],
+  "timeline": [
+   [
+    0.001,
+    "/robots.txt"
+   ],
+   [
+    0.256,
+    "/static/0"
+   ],
+   [
+    0.756,
+    "/static/1"
+   ],
+   [
+    1.256,
+    "/static/2"
+   ],
+   [
+    1.756,
+    "/static/3"
+   ],
+   [
+    2.256,
+    "/static/4"
+   ],
+   [
+    2.752,
+    "/static/5"
+   ],
+   [
+    3.251,
+    "/burst/0"
+   ],
+   [
+    3.752,
+    "/burst/1"
+   ],
+   [
+    4.756,
+    "/burst/1"
+   ],
+   [
+    5.856,
+    "/burst/2"
+   ],
+   [
+    6.956,
+    "/burst/3"
+   ],
+   [
+    8.056,
+    "/burst/4"
+   ],
+   [
+    9.156,
+    "/burst/5"
+   ]
+  ]
+ }
+}

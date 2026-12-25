@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="DejaVu Sans, Verdana, sans-serif">
+  <defs>
+    <pattern id="paper" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#f6f1e7"/><circle cx="1" cy="1" r="0.5" fill="#e6dccb"/></pattern>
+    <path id="r1" d="M120 120 H230"/>
+    <path id="r2" d="M350 120 H450"/>
+    <path id="r3" d="M570 120 H660"/>
+    <path id="r4" d="M780 120 C830 120 840 200 840 230"/>
+    <path id="r5" d="M840 290 C840 330 760 350 700 350"/>
+    <path id="r6" d="M780 260 H880"/>
+  </defs>
+  <rect width="960" height="420" rx="20" fill="url(#paper)"/>
+  <rect x="8" y="8" width="944" height="404" rx="16" fill="none" stroke="#0f8b8d" stroke-width="2" stroke-dasharray="14 6 4 6"/>
+  <text x="30" y="46" font-size="20" font-weight="bold" fill="#1c2640">how one URL is read</text>
+  <text x="30" y="68" font-size="12.5" fill="#737786">ask first, wait your turn, take the cheap road, call Chrome only for pages that are empty without it, never sneak past a challenge</text>
+
+  <g stroke="#1c2640" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <use href="#r1"/><use href="#r2"/><use href="#r3"/><use href="#r4"/><use href="#r5"/>
+  </g>
+  <g fill="#e4572e">
+    <rect x="-9" y="-6" width="18" height="12"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#r1"/></animateMotion></rect>
+  </g>
+  <rect x="-9" y="-6" width="18" height="12" fill="#0f8b8d"><animateMotion dur="1.4s" begin="0.4s" repeatCount="indefinite"><mpath href="#r2"/></animateMotion></rect>
+  <rect x="-9" y="-6" width="18" height="12" fill="#0f8b8d"><animateMotion dur="1.4s" begin="0.8s" repeatCount="indefinite"><mpath href="#r3"/></animateMotion></rect>
+  <rect x="-9" y="-6" width="18" height="12" fill="#f2a541"><animateMotion dur="1.8s" begin="1.2s" repeatCount="indefinite"><mpath href="#r4"/></animateMotion></rect>
+  <rect x="-9" y="-6" width="18" height="12" fill="#f2a541"><animateMotion dur="1.8s" begin="1.6s" repeatCount="indefinite"><mpath href="#r5"/></animateMotion></rect>
+
+  <g font-size="13" font-weight="bold" text-anchor="middle" fill="#1c2640">
+    <rect x="40" y="95" width="80" height="50" rx="25" fill="#1c2640"/><text x="80" y="125" fill="#f6f1e7">URL</text>
+    <rect x="230" y="90" width="120" height="60" rx="10" fill="#fff" stroke="#1c2640" stroke-width="2"/>
+    <text x="290" y="114">robots.txt</text><text x="290" y="132" font-size="10.5" font-weight="normal" fill="#737786">allowed for this UA?</text>
+    <rect x="450" y="90" width="120" height="60" rx="10" fill="#fff" stroke="#1c2640" stroke-width="2"/>
+    <text x="510" y="114">wait your turn</text><text x="510" y="132" font-size="10.5" font-weight="normal" fill="#737786">interval · Crawl-delay</text>
+    <text x="510" y="145" font-size="10.5" font-weight="normal" fill="#737786">· learned Retry-After</text>
+    <rect x="660" y="90" width="120" height="60" rx="10" fill="#0f8b8d"/>
+    <text x="720" y="114" fill="#fff">plain HTTP</text><text x="720" y="132" font-size="10.5" font-weight="normal" fill="#e0f2f1">honest UA · ETag/304</text>
+    <rect x="780" y="230" width="120" height="60" rx="10" fill="#fff" stroke="#f2a541" stroke-width="2.5"/>
+    <text x="840" y="254">JS shell?</text><text x="840" y="272" font-size="10.5" font-weight="normal" fill="#737786">empty root · noscript</text>
+    <rect x="560" y="320" width="140" height="60" rx="10" fill="#f2a541"/>
+    <text x="630" y="344" fill="#1c2640">headless Chrome</text><text x="630" y="362" font-size="10.5" font-weight="normal" fill="#1c2640">once, same honest UA</text>
+    <rect x="330" y="320" width="140" height="60" rx="30" fill="#1c2640"/>
+    <text x="400" y="355" fill="#f6f1e7">readable text</text>
+  </g>
+  <path d="M560 350 H470" stroke="#1c2640" stroke-width="2.5"/>
+  <path d="M720 150 C720 230 560 250 470 330" stroke="#0f8b8d" stroke-width="2.5" fill="none" stroke-dasharray="6 5">
+    <animate attributeName="stroke-dashoffset" values="22;0" dur="1s" repeatCount="indefinite"/>
+  </path>
+  <text x="728" y="176" font-size="11" fill="#0f8b8d" font-weight="bold">most pages:</text><text x="728" y="190" font-size="11" fill="#0f8b8d" font-weight="bold">text is there</text>
+
+  <g font-size="11" font-weight="bold">
+    <rect x="200" y="190" width="170" height="44" rx="8" fill="#fff" stroke="#e4572e" stroke-width="2" stroke-dasharray="5 3"/>
+    <text x="214" y="208" fill="#e4572e">disallowed → refused</text><text x="214" y="225" fill="#737786" font-weight="normal">nothing is requested</text>
+    <path d="M290 150 V190" stroke="#e4572e" stroke-width="2" stroke-dasharray="4 3"/>
+    <rect x="40" y="260" width="230" height="44" rx="8" fill="#fff" stroke="#e4572e" stroke-width="2" stroke-dasharray="5 3"/>
+    <text x="54" y="278" fill="#e4572e">bot challenge → stop, explain</text><text x="54" y="295" fill="#737786" font-weight="normal">any status, even 200 · never retried</text>
+    <path d="M660 140 C560 200 380 230 270 270" stroke="#e4572e" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+  </g>
+</svg>

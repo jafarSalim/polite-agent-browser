@@ -1,0 +1,1437 @@
+{
+ "pages": [
+  {
+   "mode": "never",
+   "kind": "static",
+   "i": 0,
+   "via": "http",
+   "recall": 0.9805825242718447,
+   "seconds": 0.008353922003152547,
+   "bytes": 1410,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "static",
+   "i": 1,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.00217469899871503,
+   "bytes": 3016,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "static",
+   "i": 2,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0023137680000218097,
+   "bytes": 1483,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "static",
+   "i": 3,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.002077049000945408,
+   "bytes": 670,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "static",
+   "i": 4,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0013486610005202238,
+   "bytes": 882,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "static",
+   "i": 5,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.002209280002716696,
+   "bytes": 851,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "static",
+   "i": 6,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0014822340017417446,
+   "bytes": 588,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "static",
+   "i": 7,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.001533963000838412,
+   "bytes": 1540,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "hybrid",
+   "i": 0,
+   "via": "http",
+   "recall": 0.9805825242718447,
+   "seconds": 0.0018434209996485151,
+   "bytes": 3826,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "hybrid",
+   "i": 1,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0020918560003337916,
+   "bytes": 5432,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "hybrid",
+   "i": 2,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0018510720001359005,
+   "bytes": 3899,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "hybrid",
+   "i": 3,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0023954870011948515,
+   "bytes": 3086,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "hybrid",
+   "i": 4,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0021497050001926254,
+   "bytes": 3298,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "hybrid",
+   "i": 5,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0026494000012462493,
+   "bytes": 3267,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "hybrid",
+   "i": 6,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0017882680003822315,
+   "bytes": 3004,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "short",
+   "i": 0,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.00135231400054181,
+   "bytes": 161,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "short",
+   "i": 1,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0016366689997084904,
+   "bytes": 160,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "short",
+   "i": 2,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0013947990009910427,
+   "bytes": 162,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "short",
+   "i": 3,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0017569629999343306,
+   "bytes": 163,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "short",
+   "i": 4,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0018477449993952177,
+   "bytes": 165,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "never",
+   "kind": "spa",
+   "i": 0,
+   "via": "http",
+   "recall": 0.0,
+   "seconds": 0.0017236909989151172,
+   "bytes": 1670,
+   "peak_mb": 0.0,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "spa",
+   "i": 1,
+   "via": "http",
+   "recall": 0.0,
+   "seconds": 0.003041161999135511,
+   "bytes": 3238,
+   "peak_mb": 0.0,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "spa",
+   "i": 2,
+   "via": "http",
+   "recall": 0.0,
+   "seconds": 0.0014823819983575959,
+   "bytes": 1694,
+   "peak_mb": 0.0,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "spa",
+   "i": 3,
+   "via": "http",
+   "recall": 0.0,
+   "seconds": 0.0018272919987794012,
+   "bytes": 880,
+   "peak_mb": 0.0,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "spa",
+   "i": 4,
+   "via": "http",
+   "recall": 0.0,
+   "seconds": 0.0015399409967358224,
+   "bytes": 1090,
+   "peak_mb": 0.0,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "spa",
+   "i": 5,
+   "via": "http",
+   "recall": 0.0,
+   "seconds": 0.0022462060005636886,
+   "bytes": 1062,
+   "peak_mb": 0.0,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "spa",
+   "i": 6,
+   "via": "http",
+   "recall": 0.0,
+   "seconds": 0.002338611000595847,
+   "bytes": 804,
+   "peak_mb": 0.0,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "spa",
+   "i": 7,
+   "via": "http",
+   "recall": 0.0,
+   "seconds": 0.0017886079986055847,
+   "bytes": 1748,
+   "peak_mb": 0.0,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "nojs",
+   "i": 0,
+   "via": "http",
+   "recall": 0.1553398058252427,
+   "seconds": 0.001382818998536095,
+   "bytes": 1748,
+   "peak_mb": 0.0,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "nojs",
+   "i": 1,
+   "via": "http",
+   "recall": 0.115625,
+   "seconds": 0.0016317569970851764,
+   "bytes": 3315,
+   "peak_mb": 0.0,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "nojs",
+   "i": 2,
+   "via": "http",
+   "recall": 0.09090909090909091,
+   "seconds": 0.0028597159980563447,
+   "bytes": 1773,
+   "peak_mb": 0.0,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "nojs",
+   "i": 3,
+   "via": "http",
+   "recall": 0.058823529411764705,
+   "seconds": 0.0020115560000704136,
+   "bytes": 960,
+   "peak_mb": 0.0,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "nojs",
+   "i": 4,
+   "via": "http",
+   "recall": 0.0963855421686747,
+   "seconds": 0.0015459470014320686,
+   "bytes": 1172,
+   "peak_mb": 0.0,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "nojs",
+   "i": 5,
+   "via": "http",
+   "recall": 0.07042253521126761,
+   "seconds": 0.0028798239982279483,
+   "bytes": 1143,
+   "peak_mb": 0.0,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "never",
+   "kind": "nojs",
+   "i": 6,
+   "via": "http",
+   "recall": 0.07317073170731707,
+   "seconds": 0.0016580659976170864,
+   "bytes": 887,
+   "peak_mb": 0.0,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "static",
+   "i": 0,
+   "via": "chrome",
+   "recall": 0.9805825242718447,
+   "seconds": 0.5591662750011892,
+   "bytes": 2968,
+   "peak_mb": 1153.52734375,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "static",
+   "i": 1,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.537304336001398,
+   "bytes": 6034,
+   "peak_mb": 1157.078125,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "static",
+   "i": 2,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5527128260000609,
+   "bytes": 2974,
+   "peak_mb": 1150.796875,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "static",
+   "i": 3,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5791656399997009,
+   "bytes": 1342,
+   "peak_mb": 1157.52734375,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "static",
+   "i": 4,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5549750069985748,
+   "bytes": 1766,
+   "peak_mb": 1160.4375,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "static",
+   "i": 5,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5806132580000849,
+   "bytes": 1704,
+   "peak_mb": 1157.29296875,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "static",
+   "i": 6,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5827722520007228,
+   "bytes": 1178,
+   "peak_mb": 1156.0390625,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "static",
+   "i": 7,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5942691939999349,
+   "bytes": 3082,
+   "peak_mb": 1163.1015625,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "hybrid",
+   "i": 0,
+   "via": "chrome",
+   "recall": 0.9805825242718447,
+   "seconds": 0.6052173089992721,
+   "bytes": 7800,
+   "peak_mb": 1161.6171875,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "hybrid",
+   "i": 1,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6106078560005699,
+   "bytes": 10866,
+   "peak_mb": 1163.25,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "hybrid",
+   "i": 2,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5334273660009785,
+   "bytes": 7806,
+   "peak_mb": 1161.9375,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "hybrid",
+   "i": 3,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5655100190015219,
+   "bytes": 6174,
+   "peak_mb": 1157.37890625,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "hybrid",
+   "i": 4,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.592912587999308,
+   "bytes": 6598,
+   "peak_mb": 1154.1171875,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "hybrid",
+   "i": 5,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6067284230011865,
+   "bytes": 6536,
+   "peak_mb": 1160.4140625,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "hybrid",
+   "i": 6,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5489777799994044,
+   "bytes": 6010,
+   "peak_mb": 1162.203125,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "short",
+   "i": 0,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5786498759989627,
+   "bytes": 324,
+   "peak_mb": 1149.0703125,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "short",
+   "i": 1,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5702577880001627,
+   "bytes": 322,
+   "peak_mb": 1153.01171875,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "short",
+   "i": 2,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5722626960014168,
+   "bytes": 326,
+   "peak_mb": 1151.10546875,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "short",
+   "i": 3,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5725817790007568,
+   "bytes": 328,
+   "peak_mb": 1155.78515625,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "short",
+   "i": 4,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5776235880002787,
+   "bytes": 332,
+   "peak_mb": 1155.1875,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "always",
+   "kind": "spa",
+   "i": 0,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5690779860015027,
+   "bytes": 4717,
+   "peak_mb": 1165.01953125,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "spa",
+   "i": 1,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5439046989995404,
+   "bytes": 9319,
+   "peak_mb": 1148.16015625,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "spa",
+   "i": 2,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6245799470016209,
+   "bytes": 4702,
+   "peak_mb": 1167.6796875,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "spa",
+   "i": 3,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6071698040032061,
+   "bytes": 2254,
+   "peak_mb": 1160.30859375,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "spa",
+   "i": 4,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6222363269989728,
+   "bytes": 2884,
+   "peak_mb": 1162.42578125,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "spa",
+   "i": 5,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5964579200008302,
+   "bytes": 2798,
+   "peak_mb": 1161.69140625,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "spa",
+   "i": 6,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6166453330006334,
+   "bytes": 2017,
+   "peak_mb": 1160.9140625,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "spa",
+   "i": 7,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5881862159985758,
+   "bytes": 4856,
+   "peak_mb": 1162.8359375,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "nojs",
+   "i": 0,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.555340905997582,
+   "bytes": 4873,
+   "peak_mb": 1153.625,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "nojs",
+   "i": 1,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5907909289999225,
+   "bytes": 9473,
+   "peak_mb": 1163.29296875,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "nojs",
+   "i": 2,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5427042160008568,
+   "bytes": 4860,
+   "peak_mb": 1166.67578125,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "nojs",
+   "i": 3,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5416043510012969,
+   "bytes": 2414,
+   "peak_mb": 1160.73046875,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "nojs",
+   "i": 4,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5327380950002407,
+   "bytes": 3048,
+   "peak_mb": 1161.03125,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "nojs",
+   "i": 5,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5965216889999283,
+   "bytes": 2960,
+   "peak_mb": 1167.75,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "always",
+   "kind": "nojs",
+   "i": 6,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5617455909996352,
+   "bytes": 2183,
+   "peak_mb": 1157.078125,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "static",
+   "i": 0,
+   "via": "http",
+   "recall": 0.9805825242718447,
+   "seconds": 0.003351456001837505,
+   "bytes": 1410,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "static",
+   "i": 1,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0019457890011835843,
+   "bytes": 3016,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "static",
+   "i": 2,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.002473032000125386,
+   "bytes": 1483,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "static",
+   "i": 3,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0026424060015415307,
+   "bytes": 670,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "static",
+   "i": 4,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0015611330018145964,
+   "bytes": 882,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "static",
+   "i": 5,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0016818090007291175,
+   "bytes": 851,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "static",
+   "i": 6,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.002327829999558162,
+   "bytes": 588,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "static",
+   "i": 7,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0026766519986267667,
+   "bytes": 1540,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "hybrid",
+   "i": 0,
+   "via": "http",
+   "recall": 0.9805825242718447,
+   "seconds": 0.0028563630003191065,
+   "bytes": 3826,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "hybrid",
+   "i": 1,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.002524383999116253,
+   "bytes": 5432,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "hybrid",
+   "i": 2,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0034941310004796833,
+   "bytes": 3899,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "hybrid",
+   "i": 3,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0030536849990312476,
+   "bytes": 3086,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "hybrid",
+   "i": 4,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0019127740015392192,
+   "bytes": 3298,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "hybrid",
+   "i": 5,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0031809739994059782,
+   "bytes": 3267,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "hybrid",
+   "i": 6,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.00361725300172111,
+   "bytes": 3004,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "short",
+   "i": 0,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0013348389984457754,
+   "bytes": 161,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "short",
+   "i": 1,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0016044959993450902,
+   "bytes": 160,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "short",
+   "i": 2,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0015959369993652217,
+   "bytes": 162,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "short",
+   "i": 3,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0011981610005022958,
+   "bytes": 163,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "short",
+   "i": 4,
+   "via": "http",
+   "recall": 1.0,
+   "seconds": 0.0014373369995155372,
+   "bytes": 165,
+   "peak_mb": 0.0,
+   "js": [],
+   "needs_js": false
+  },
+  {
+   "mode": "auto",
+   "kind": "spa",
+   "i": 0,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5775060289997782,
+   "bytes": 4717,
+   "peak_mb": 1149.97265625,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "spa",
+   "i": 1,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5971837990000495,
+   "bytes": 9319,
+   "peak_mb": 1155.78125,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "spa",
+   "i": 2,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6003285789993242,
+   "bytes": 4702,
+   "peak_mb": 1161.07421875,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "spa",
+   "i": 3,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6468434300004446,
+   "bytes": 2254,
+   "peak_mb": 1152.8203125,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "spa",
+   "i": 4,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5638086830003886,
+   "bytes": 2884,
+   "peak_mb": 1160.11328125,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "spa",
+   "i": 5,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6439574269970763,
+   "bytes": 2798,
+   "peak_mb": 1163.48046875,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "spa",
+   "i": 6,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6308543779996398,
+   "bytes": 2017,
+   "peak_mb": 1162.03125,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "spa",
+   "i": 7,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.5913870309996128,
+   "bytes": 4856,
+   "peak_mb": 1152.953125,
+   "js": [
+    "empty app root (root)",
+    "4 scripts but only 1 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "nojs",
+   "i": 0,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6269911429990316,
+   "bytes": 4873,
+   "peak_mb": 1162.07421875,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "nojs",
+   "i": 1,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.637616762000107,
+   "bytes": 9473,
+   "peak_mb": 1166.125,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "nojs",
+   "i": 2,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.654914512000687,
+   "bytes": 4860,
+   "peak_mb": 1162.08984375,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "nojs",
+   "i": 3,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6119283139996696,
+   "bytes": 2414,
+   "peak_mb": 1164.04296875,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "nojs",
+   "i": 4,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.648675076001382,
+   "bytes": 3048,
+   "peak_mb": 1158.55859375,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "nojs",
+   "i": 5,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6422981079995225,
+   "bytes": 2960,
+   "peak_mb": 1162.41796875,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  },
+  {
+   "mode": "auto",
+   "kind": "nojs",
+   "i": 6,
+   "via": "chrome",
+   "recall": 1.0,
+   "seconds": 0.6634872709983028,
+   "bytes": 2183,
+   "peak_mb": 1157.7109375,
+   "js": [
+    "noscript asks for JavaScript",
+    "4 scripts but only 3 words of text"
+   ],
+   "needs_js": true
+  }
+ ],
+ "summary": {
+  "never": {
+   "recall": 0.5891954652507728,
+   "recall_js_pages": 0.04404508234889051,
+   "seconds_total": 0.07420885299507063,
+   "seconds_median": 0.0018434209996485151,
+   "bytes_total": 60247,
+   "peak_mb_max": 0.0,
+   "chrome_pages": 0,
+   "pages": 35
+  },
+  "always": {
+   "recall": 0.9988904299583912,
+   "recall_js_pages": 1.0,
+   "seconds_total": 20.16543986500983,
+   "seconds_median": 0.5776235880002787,
+   "bytes_total": 137828,
+   "peak_mb_max": 1167.75,
+   "chrome_pages": 35,
+   "pages": 35
+  },
+  "auto": {
+   "recall": 0.9988904299583912,
+   "recall_js_pages": 1.0,
+   "seconds_total": 9.38425098299922,
+   "seconds_median": 0.003351456001837505,
+   "bytes_total": 100421,
+   "peak_mb_max": 1166.125,
+   "chrome_pages": 15,
+   "pages": 35
+  }
+ },
+ "detector": {
+  "tp": 15,
+  "fp": 0,
+  "fn": 0,
+  "tn": 20
+ }
+}

@@ -1,0 +1,421 @@
+{
+ "rows": [
+  {
+   "url": "https://pypi.org/project/requests/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 1.1322021484375,
+   "bytes": 334308,
+   "words": 3204,
+   "title": "requests \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/numpy/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 1.1962406635284424,
+   "bytes": 1495033,
+   "words": 17298,
+   "title": "numpy \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/pandas/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 1.0123491287231445,
+   "bytes": 1330237,
+   "words": 15899,
+   "title": "pandas \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/flask/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 0.783829927444458,
+   "bytes": 186237,
+   "words": 2057,
+   "title": "Flask \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/django/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 1.1402404308319092,
+   "bytes": 698274,
+   "words": 5537,
+   "title": "Django \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/pytest/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 0.9097437858581543,
+   "bytes": 387894,
+   "words": 3610,
+   "title": "pytest \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/scipy/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 1.0855474472045898,
+   "bytes": 1356249,
+   "words": 15752,
+   "title": "scipy \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/matplotlib/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 1.0209217071533203,
+   "bytes": 1261756,
+   "words": 14137,
+   "title": "matplotlib \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/httpx/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 0.8308272361755371,
+   "bytes": 184470,
+   "words": 1993,
+   "title": "httpx \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/fastapi/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 1.0772254467010498,
+   "bytes": 644933,
+   "words": 6839,
+   "title": "fastapi \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/pydantic/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 0.9781224727630615,
+   "bytes": 634208,
+   "words": 14511,
+   "title": "pydantic \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/click/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 0.9425857067108154,
+   "bytes": 187293,
+   "words": 2021,
+   "title": "click \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/rich/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 1.0424506664276123,
+   "bytes": 387637,
+   "words": 4432,
+   "title": "rich \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/torch/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 1.021364450454712,
+   "bytes": 694589,
+   "words": 10234,
+   "title": "torch \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/black/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 1.0691618919372559,
+   "bytes": 868270,
+   "words": 25593,
+   "title": "black \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/sqlalchemy/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 1.1658935546875,
+   "bytes": 1920289,
+   "words": 21307,
+   "title": "SQLAlchemy \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/boto3/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 1.2266960144042969,
+   "bytes": 3070746,
+   "words": 23251,
+   "title": "boto3 \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/pillow/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 0.7017595767974854,
+   "bytes": 1770155,
+   "words": 20780,
+   "title": "pillow \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/jinja2/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 0.775245189666748,
+   "bytes": 169193,
+   "words": 1962,
+   "title": "Jinja2 \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/project/attrs/",
+   "ok": true,
+   "via": "http",
+   "status": 200,
+   "seconds": 0.9441952705383301,
+   "bytes": 159480,
+   "words": 2200,
+   "title": "attrs \u00b7 PyPI",
+   "js": [],
+   "refused": ""
+  },
+  {
+   "url": "https://pypi.org/search/?q=agent",
+   "ok": false,
+   "via": "refused",
+   "status": 0,
+   "refused": "disallowed by robots.txt for this user agent",
+   "seconds": 0.00021505355834960938,
+   "requests": 0
+  },
+  {
+   "url": "https://pypi.org/simple/requests/",
+   "ok": false,
+   "via": "refused",
+   "status": 0,
+   "refused": "disallowed by robots.txt for this user agent",
+   "seconds": 2.9087066650390625e-05,
+   "requests": 0
+  },
+  {
+   "url": "https://pypi.org/pypi/requests/json",
+   "ok": false,
+   "via": "refused",
+   "status": 0,
+   "refused": "disallowed by robots.txt for this user agent",
+   "seconds": 2.4318695068359375e-05,
+   "requests": 0
+  },
+  {
+   "url": "https://www.npmjs.com/package/react",
+   "ok": false,
+   "via": "refused",
+   "status": 403,
+   "refused": "the site answered with a bot challenge; this reader does not solve, evade or retry challenges",
+   "seconds": 1.163252592086792
+  }
+ ],
+ "pypi_requests": 21,
+ "min_gap_s": 0.9992172718048096,
+ "log": [
+  {
+   "t": 1798213374.11286,
+   "url": "https://pypi.org/robots.txt",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213375.1129155,
+   "url": "https://pypi.org/project/requests/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213376.1128888,
+   "url": "https://pypi.org/project/numpy/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213377.1128986,
+   "url": "https://pypi.org/project/pandas/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213378.112905,
+   "url": "https://pypi.org/project/flask/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213379.1128607,
+   "url": "https://pypi.org/project/django/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213380.1128554,
+   "url": "https://pypi.org/project/pytest/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213381.1128788,
+   "url": "https://pypi.org/project/scipy/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213382.112891,
+   "url": "https://pypi.org/project/matplotlib/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213383.1128821,
+   "url": "https://pypi.org/project/httpx/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213384.112863,
+   "url": "https://pypi.org/project/fastapi/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213385.1128483,
+   "url": "https://pypi.org/project/pydantic/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213386.112848,
+   "url": "https://pypi.org/project/click/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213387.1128795,
+   "url": "https://pypi.org/project/rich/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213388.1128612,
+   "url": "https://pypi.org/project/torch/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213389.1128407,
+   "url": "https://pypi.org/project/black/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213390.1129055,
+   "url": "https://pypi.org/project/sqlalchemy/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213391.1136642,
+   "url": "https://pypi.org/project/boto3/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213392.1128814,
+   "url": "https://pypi.org/project/pillow/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213393.112853,
+   "url": "https://pypi.org/project/jinja2/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213394.1128576,
+   "url": "https://pypi.org/project/attrs/",
+   "status": 200,
+   "host": "pypi.org"
+  },
+  {
+   "t": 1798213394.202675,
+   "url": "https://www.npmjs.com/robots.txt",
+   "status": 403,
+   "host": "www.npmjs.com"
+  },
+  {
+   "t": 1798213395.202885,
+   "url": "https://www.npmjs.com/package/react",
+   "status": 403,
+   "host": "www.npmjs.com"
+  }
+ ]
+}

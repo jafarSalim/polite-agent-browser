@@ -1,0 +1,6 @@
+# the reader itself: standard library only (Chrome optional)
+psutil      # experiments/run_bench.py
+matplotlib  # experiments/make_figures.py
+numpy       # experiments/make_figures.py
+cairocffi   # demo/anim_wire.py
+pytest      # tests
